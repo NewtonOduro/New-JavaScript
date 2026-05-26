@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>RPS Arena</title>
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="bg-black text-white min-h-screen flex items-center justify-center p-6">
+
+  <!-- Main Container -->
+  <div class="w-full max-w-md bg-gray-900 rounded-3xl shadow-2xl p-8 text-center" >
+
+    <!-- Title -->
+    <h1 class="text-4xl font-bold mb-2">
+      ✊ RPS Arena ✋
+    </h1>
+
+    <p class="text-gray-400 mb-8">
+      Rock • Paper • Scissors
+    </p>
+
+    <!-- Score Board -->
+    <div class="flex justify-center gap-8 mb-8">
+
+      <div class="bg-gray-800 px-6 py-4 rounded-2xl">
+        <h2 class="text-sm text-gray-400">YOU</h2>
+        <p id="playerScore" class="text-3xl font-bold">
+          0
+        </p>
+      </div>
+
+      <div class="bg-gray-800 px-6 py-4 rounded-2xl">
+        <h2 class="text-sm text-gray-400">CPU</h2>
+        <p id="cpuScore" class="text-3xl font-bold">
+          0
+        </p>
+      </div>
+
+    </div>
+
+    <!-- Buttons -->
+    <div class="grid grid-cols-3 gap-4 mb-8">
+
+      <button onclick="playGame('rock')"
+        class="bg-gray-800 hover:bg-gray-700 hover:scale-105 transition duration-300 p-6 rounded-2xl text-5xl shadow-lg">
+        ✊
+      </button>
+
+      <button onclick="playGame('paper')"
+        class="bg-gray-800 hover:bg-gray-700 hover:scale-105 transition duration-300 p-6 rounded-2xl text-5xl shadow-lg">
+        ✋
+      </button>
+
+      <button onclick="playGame('scissors')"
+        class="bg-gray-800 hover:bg-gray-700 hover:scale-105 transition duration-300 p-6 rounded-2xl text-5xl shadow-lg">
+        ✌️
+      </button>
+
+    </div>
+
+    <!-- Choices -->
+    <div class="mb-6">
+
+      <p class="text-gray-400 mb-2">
+        Your Choice
+      </p>
+
+      <div id="playerChoice" class="text-6xl mb-4">
+        ❔
+      </div>
+
+      <p class="text-gray-400 mb-2">
+        Computer Choice
+      </p>
+
+      <div id="computerChoice" class="text-6xl">
+        ❔
+      </div>
+
+    </div>
+
+    <!-- Result -->
+    <div id="result" class="text-3xl font-bold mt-6">
+      Choose a move
+    </div>
+
+    <!-- Reset -->
+    <button onclick="resetGame()" class="mt-8 bg-red-500 hover:bg-red-600 px-6 py-3 rounded-xl font-bold transition">
+      Reset Game
+    </button>
+
+  </div>
+
+  <!-- JavaScript File -->
+  <script src="Script.js"></script>
+
+</body>
+
+</html>
